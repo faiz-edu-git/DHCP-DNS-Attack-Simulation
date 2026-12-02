@@ -1,5 +1,5 @@
 # DHCP-DNS-Attack-Simulation
-Cyber Security Lab Semester project of BSIT 6th semester students of UMT Lahore, Pakistan <br>
+Cyber Security Lab Semester project of BSIT 6th semester students of UMT Lahore, Pakistan. <br>
 ## Group Members: 
 Faizullah Khan (S2024105036) \
 Syed Fasiuddin (S2024105024) \
